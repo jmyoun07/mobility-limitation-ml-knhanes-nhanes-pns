@@ -1,0 +1,98 @@
+{
+ "core": {
+  "predictors": [
+   "age",
+   "male",
+   "bmi",
+   "srh"
+  ],
+  "intercept": -13.106338207666543,
+  "coefficients": {
+   "age": 0.09083251258801016,
+   "male": -0.567926904844675,
+   "bmi": 0.09523205369843744,
+   "srh": 0.9563200983394571
+  },
+  "imputation_medians": {
+   "age": 65.0,
+   "male": 0.0,
+   "bmi": 23.94166189554475,
+   "srh": 3.0
+  },
+  "C": 1.0
+ },
+ "extended": {
+  "predictors": [
+   "age",
+   "male",
+   "bmi",
+   "srh",
+   "edu",
+   "arthritis",
+   "active"
+  ],
+  "intercept": -11.995774076048928,
+  "coefficients": {
+   "age": 0.07968414663002626,
+   "male": -0.3740756475570247,
+   "bmi": 0.08414336075807081,
+   "srh": 0.8906930780358283,
+   "edu": -0.10448646350505246,
+   "arthritis": 0.6204920455837684,
+   "active": -0.8903216390376735
+  },
+  "imputation_medians": {
+   "age": 65.0,
+   "male": 0.0,
+   "bmi": 23.94166189554475,
+   "srh": 3.0,
+   "edu": 1.0,
+   "arthritis": 0.0,
+   "active": 0.0
+  },
+  "C": 10.0
+ },
+ "full": {
+  "predictors": [
+   "age",
+   "male",
+   "bmi",
+   "srh",
+   "edu",
+   "arthritis",
+   "active",
+   "diabetes",
+   "hypertension",
+   "smoker",
+   "depressed"
+  ],
+  "intercept": -12.324448982312255,
+  "coefficients": {
+   "age": 0.08364771312841782,
+   "male": -0.4025257197868419,
+   "bmi": 0.08578783128345557,
+   "srh": 0.77970334122218,
+   "edu": -0.12355090895677906,
+   "arthritis": 0.6003554274068614,
+   "active": -0.846065308989868,
+   "diabetes": 0.23657633592526942,
+   "hypertension": -0.0677141696587733,
+   "smoker": 0.358941132291118,
+   "depressed": 0.6547357209777908
+  },
+  "imputation_medians": {
+   "age": 65.0,
+   "male": 0.0,
+   "bmi": 23.94166189554475,
+   "srh": 3.0,
+   "edu": 1.0,
+   "arthritis": 0.0,
+   "active": 0.0,
+   "diabetes": 0.0,
+   "hypertension": 0.0,
+   "smoker": 0.0,
+   "depressed": 0.0
+  },
+  "C": 0.1
+ }
+}
