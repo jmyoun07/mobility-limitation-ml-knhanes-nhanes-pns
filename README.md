@@ -29,6 +29,8 @@ extended and full models are also given there.
 | `07_fig1_redraw.py` | Figure 1 |
 
 The random seed is 20261120. Aggregate results are in `results/`.
+`results/supp_tables_S6-S8_S11-S12.md` contains Supplementary Tables S6, S7, S8, S11, and S12, numbered as in the
+article's Supplementary File 2. The final model equations are in Supplementary Table S5.
 
 ## Data
 
