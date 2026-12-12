@@ -31,6 +31,8 @@ extended and full models are also given there.
 The random seed is 20261120. Aggregate results are in `results/`.
 `results/supp_tables_S6-S8_S11-S12.md` contains Supplementary Tables S6, S7, S8, S11, and S12, numbered as in the
 article's Supplementary File 2. The final model equations are in Supplementary Table S5.
+`results/extended_ml/nested_cv.json` and `results/extended_ml/validation.json` hold the aggregate results of the post hoc
+benchmark of 18 algorithms, the source of Supplementary Tables S9 and S10 (`citl` is the calibration intercept).
 
 ## Data
 
